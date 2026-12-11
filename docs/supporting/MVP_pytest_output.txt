@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.10.14, pytest-8.4.2, pluggy-1.5.0 -- /Users/zahra.es/anaconda3/bin/python3
+cachedir: .pytest_cache
+rootdir: /Users/zahra.es/Documents/bulut-bilişim/Final_Project/deliverables/05_MVP_Source
+plugins: anyio-4.10.0
+collecting ... collected 15 items
+
+tests/test_platform.py::test_health_reports_simulation_mode PASSED       [  6%]
+tests/test_platform.py::test_all_20_departments_and_22_agents_present PASSED [ 13%]
+tests/test_platform.py::test_rbac_denies_finance_to_employee PASSED      [ 20%]
+tests/test_platform.py::test_hr_salary_masked_for_non_hr PASSED          [ 26%]
+tests/test_platform.py::test_scenario_a_requires_approval_then_executes PASSED [ 33%]
+tests/test_platform.py::test_no_side_effect_before_approval PASSED       [ 40%]
+tests/test_platform.py::test_scenario_c_small_order_auto_fulfils_and_reserves_stock PASSED [ 46%]
+tests/test_platform.py::test_scenario_c_payment_failure_is_rejected PASSED [ 53%]
+tests/test_platform.py::test_idempotent_replay_returns_same_workflow PASSED [ 60%]
+tests/test_platform.py::test_prompt_injection_is_blocked PASSED          [ 66%]
+tests/test_platform.py::test_transient_model_errors_are_retried PASSED   [ 73%]
+tests/test_platform.py::test_persistent_failure_goes_to_dlq PASSED       [ 80%]
+tests/test_platform.py::test_scenarios_b_d_e_reach_approval PASSED       [ 86%]
+tests/test_platform.py::test_scenario_e_requires_executive_role PASSED   [ 93%]
+tests/test_platform.py::test_audit_chain_valid PASSED                    [100%]
+
+============================== 15 passed in 0.47s ==============================

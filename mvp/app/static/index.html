@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multi-Agent Enterprise Platform — Local MVP (Group 26)</title>
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<aside>
+  <div class="brand">Multi-Agent<br><span>Enterprise Platform</span></div>
+  <nav id="nav"></nav>
+  <div class="sim">LOCAL SIMULATION<br>no AWS · mock LLM</div>
+</aside>
+<main>
+  <header>
+    <h1 id="title">Dashboard</h1>
+    <div class="who">
+      <label>Demo role
+        <select id="role"><option>employee</option><option>sales_manager</option><option>finance_manager</option><option>hr_manager</option><option>executive</option><option>customer</option><option>admin</option></select>
+      </label>
+      <label>User <input id="user" value="demo.user" size="12"></label>
+    </div>
+  </header>
+  <section id="view"></section>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>
